@@ -1,0 +1,1 @@
+import{gt as e,t}from"./mechant-Cq-AsV3-.js";async function n(){return{mechant:await new e().loadAsync(t)}}export{n as t};
